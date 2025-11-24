@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA Architect - Kiến Tạo Không Gian Sống</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+        body { font-family: 'Montserrat', sans-serif; }
+        
+        /* Đã trỏ đến ảnh số 1.jpg */
+        .hero-bg {
+            background-image: url('1.jpg'); 
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-white">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-widest border-2 border-black px-2 py-1">LA ARCHITECT</a>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-wide">
+                <a href="#home" class="hover:text-orange-600 transition">Trang chủ</a>
+                <a href="#about" class="hover:text-orange-600 transition">Về chúng tôi</a>
+                <a href="#services" class="hover:text-orange-600 transition">Dịch vụ</a>
+                <a href="#projects" class="hover:text-orange-600 transition">Dự án</a>
+                <a href="#contact" class="bg-black text-white px-5 py-2 hover:bg-orange-600 transition">Liên hệ</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-bg h-screen flex items-center justify-center relative">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">KIẾN TẠO KHÔNG GIAN <br> ĐẲNG CẤP</h1>
+            <p class="text-xl md:text-2xl font-light mb-8">Chuyên nghiệp - Sáng tạo - Tận tâm</p>
+            <a href="#contact" class="inline-block bg-white text-black font-semibold px-8 py-3 hover:bg-orange-600 hover:text-white transition duration-300">TƯ VẤN NGAY</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-20 container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="2.jpg" alt="Văn phòng LA Architect" class="shadow-xl w-full h-96 object-cover rounded-lg">
+            </div>
+            <div class="md:w-1/2">
+                <h4 class="text-orange-600 font-bold uppercase mb-2">Về chúng tôi</h4>
+                <h2 class="text-3xl font-bold mb-6">LA ARCHITECT VIETNAM</h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Chào mừng bạn đến với LA Architect. Chúng tôi là đơn vị chuyên tư vấn thiết kế kiến trúc và nội thất uy tín. Với đội ngũ kiến trúc sư giàu kinh nghiệm và nhiệt huyết, LA Architect cam kết mang đến những giải pháp không gian tối ưu, thẩm mỹ và bền vững theo thời gian.
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center"><i class="fas fa-check text-orange-600 mr-3"></i> Thiết kế độc bản, mang đậm dấu ấn cá nhân.</li>
+                    <li class="flex items-center"><i class="fas fa-check text-orange-600 mr-3"></i> Tối ưu công năng và chi phí.</li>
+                    <li class="flex items-center"><i class="fas fa-check text-orange-600 mr-3"></i> Quy trình làm việc chuyên nghiệp.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h4 class="text-orange-600 font-bold uppercase mb-2">Lĩnh vực hoạt động</h4>
+            <h2 class="text-3xl font-bold mb-12">DỊCH VỤ CỦA CHÚNG TÔI</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-ruler-combined"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Thiết Kế Kiến Trúc</h3>
+                    <p class="text-gray-600">Tư vấn thiết kế biệt thự, nhà phố, nhà vườn với phong cách hiện đại, tân cổ điển phù hợp với nhu cầu gia chủ.</p>
+                </div>
+                <div class="bg-white p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-couch"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Thiết Kế Nội Thất</h3>
+                    <p class="text-gray-600">Sáng tạo không gian sống tiện nghi, sang trọng. Lựa chọn vật liệu và bài trí nội thất tinh tế.</p>
+                </div>
+                <div class="bg-white p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-hard-hat"></i></div>
+                    <h3 class="text-xl font-bold mb-3">Thi Công Trọn Gói</h3>
+                    <p class="text-gray-600">Dịch vụ xây nhà trọn gói, giám sát thi công đảm bảo chất lượng và tiến độ đúng cam kết.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-12">
+            <h4 class="text-orange-600 font-bold uppercase mb-2">Dự án tiêu biểu</h4>
+            <h2 class="text-3xl font-bold">CÔNG TRÌNH ĐÃ THỰC HIỆN</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden cursor-pointer">
+                <img src="3.jpg" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Resort Nghỉ Dưỡng">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-center items-center text-white">
+                    <h3 class="text-xl font-bold">Resort Sinh Thái</h3>
+                    <p>Kiến trúc xanh</p>
+                </div>
+            </div>
+             <div class="group relative overflow-hidden cursor-pointer">
+                <img src="4.jpg" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Biệt thự Hiện đại">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-center items-center text-white">
+                    <h3 class="text-xl font-bold">Biệt thự Minimalist</h3>
+                    <p>Kiến trúc hiện đại</p>
+                </div>
+            </div>
+             <div class="group relative overflow-hidden cursor-pointer">
+                <img src="5.jpg" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" alt="Nhà phố cao tầng">
+                <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-center items-center text-white">
+                    <h3 class="text-xl font-bold">Nhà phố No.10</h3>
+                    <p>Nhà ở kết hợp kinh doanh</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-10">
+            <a href="https://www.facebook.com/LaArchitectVN" target="_blank" class="text-orange-600 font-bold hover:underline">Xem thêm dự án trên Fanpage <i class="fas fa-arrow-right ml-1"></i></a>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-gray-900 text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">LIÊN HỆ VỚI CHÚNG TÔI</h2>
+                    <p class="text-gray-400 mb-8">Hãy để LA Architect giúp bạn xây dựng ngôi nhà mơ ước. Liên hệ ngay để nhận tư vấn miễn phí.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-orange-600 mt-1 w-8"></i>
+                            <p>Số 10, ngõ 125, phố Vĩnh Phúc, Phường Vĩnh Phúc, Quận Ba Đình, Hà Nội</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-orange-600 w-8"></i>
+                            <p>093 220 68 86</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-orange-600 w-8"></i>
+                            <p>contact@laarchitect.vn</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fab fa-facebook text-orange-600 w-8"></i>
+                            <a href="https://www.facebook.com/LaArchitectVN" class="hover:text-orange-600">facebook.com/LaArchitectVN</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-gray-800 p-8 rounded-lg">
+                    <form>
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium mb-2">Họ và tên</label>
+                            <input type="text" class="w-full p-3 bg-gray-700 rounded border border-gray-600 focus:border-orange-600 focus:outline-none" placeholder="Nhập tên của bạn">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-medium mb-2">Số điện thoại</label>
+                            <input type="text" class="w-full p-3 bg-gray-700 rounded border border-gray-600 focus:border-orange-600 focus:outline-none" placeholder="Nhập SĐT">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium mb-2">Lời nhắn / Yêu cầu</label>
+                            <textarea class="w-full p-3 bg-gray-700 rounded border border-gray-600 focus:border-orange-600 focus:outline-none h-32" placeholder="Nội dung cần tư vấn..."></textarea>
+                        </div>
+                        <button class="w-full bg-orange-600 py-3 font-bold rounded hover:bg-orange-700 transition">GỬI YÊU CẦU</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-500 py-6 text-center text-sm">
+        <p>&copy; 2025 CÔNG TY CỔ PHẦN LA ARCHITECT. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
